@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import SponsorBanner from "./sponsors/sponsor-banner";
 
 export const metadata: Metadata = {
@@ -44,7 +43,8 @@ export default function QECMLPage() {
     <>
       <main
         id="main-content"
-        className="relative overflow-hidden text-white"
+        className="relative overflow-hidden bg-neutral-950 text-white"
+        style={{ fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif' }}
       >
         <Image
           src="/images/qecml/misc/landscape.jpeg"
@@ -55,40 +55,52 @@ export default function QECMLPage() {
           className="object-cover"
           style={{ objectPosition: "center 15%" }}
         />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-neutral-950/45"
-        />
+        <div aria-hidden="true" className="absolute inset-0 bg-neutral-950/45" />
 
-        <nav className="relative z-10 flex items-center justify-between py-4 pl-20 pr-6 sm:pl-24 sm:pr-10 lg:pl-28 lg:pr-16">
-          <Link
-            href="/events"
-            className="text-sm font-bold uppercase tracking-[0.18em] text-white/85 transition hover:text-[#FFCC00]"
-          >
-            ← QCSA Events
-          </Link>
-        </nav>
+        <section className="relative z-10 flex flex-col items-center px-6 pb-14 pt-10 text-center sm:pb-20 sm:pt-12">
+          <p className="text-[0.7rem] font-bold uppercase tracking-[0.2em] text-[#FFCC00] sm:text-sm sm:tracking-[0.3em]">
+            Quantum Error Correction × Machine Learning
+          </p>
 
-        <section className="relative z-10 flex min-h-[360px] items-center justify-center px-6 py-7 text-center sm:min-h-[390px] sm:py-8">
-          <div className="mx-auto max-w-6xl">
-            <p className="mb-4 text-sm font-bold uppercase tracking-[0.3em] text-[#FFCC00] sm:mb-5 sm:text-base">
-              Quantum Error Correction × Machine Learning
-            </p>
-
-            <h1 className="text-[clamp(4rem,15vw,9rem)] font-bold leading-[0.84] tracking-[-0.07em] text-white">
-              QECML 2027
+          <div className="mt-4 flex items-center justify-center gap-6 sm:gap-14 lg:gap-20">
+            <Image
+              src="/images/qecml/misc/logo.png"
+              alt="QCSA logo"
+              width={490}
+              height={509}
+              priority
+              className="h-12 w-auto shrink-0 brightness-0 invert sm:h-24 lg:h-32"
+            />
+            <h1 className="text-[clamp(3.5rem,15vw,10rem)] font-extrabold leading-[0.9] tracking-[-0.05em] text-white">
+              QECML
             </h1>
-
-            <div className="mx-auto my-5 h-1 w-20 bg-[#FFCC00] sm:my-6" />
-
-            <p className="text-3xl font-bold tracking-tight text-white sm:text-5xl">
-              March 10-12
-            </p>
-
-            <p className="mt-3 text-xl font-bold uppercase tracking-[0.24em] text-[#FFCC00] sm:text-2xl">
-              USC
-            </p>
+            <Image
+              src="/images/qecml/misc/usc-shield/PNG/RGB/Shield_RegUse_Wh_RGB.png"
+              alt="USC shield"
+              width={345}
+              height={388}
+              priority
+              className="h-12 w-auto origin-center scale-[1.8] shrink-0 sm:h-24 lg:h-32"
+            />
           </div>
+          <p className="mt-2 text-lg font-medium text-white/90 sm:text-2xl">
+            A 3-day workshop at USC
+          </p>
+
+          <div className="my-6 h-1.5 w-24 bg-[#FFCC00]" />
+
+          <p className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
+            March 10 – 12, 2027
+          </p>
+
+          <a
+            href={APPLICATION_FORM_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-8 inline-flex items-center gap-2 rounded bg-[#FFCC00] px-8 py-3.5 text-base font-extrabold uppercase tracking-[0.12em] text-[#720000] shadow-md transition hover:bg-[#990000] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#990000]"
+          >
+            Apply now <span aria-hidden="true">↗</span>
+          </a>
         </section>
       </main>
 
@@ -111,7 +123,7 @@ export default function QECMLPage() {
 
           <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { label: "Application deadline", /* date: "January 9, 2027", */ date: "Jan 9, 2027", href: APPLICATION_FORM_URL },
+              { label: "Application deadline", /* date: "January 9, 2027", */ date: "Jan 9, 2027" },
               { label: "Acceptance notification", /* date: "January 27, 2027", */ date: "TBD" },
               { label: "Registration deadline", /* date: "February 10, 2027", */ date: "TBD" },
               { label: "Late registration deadline", /* date: "February 17, 2027", */ date: "TBD" },
@@ -169,6 +181,8 @@ export default function QECMLPage() {
         <div className="mx-auto grid max-w-7xl overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-xl md:h-[30rem] md:grid-rows-2">
           <div className="grid min-h-0 md:grid-cols-2">
           <div className="flex flex-col justify-center p-4 sm:p-5 lg:p-6">
+            <div className="flex items-center gap-5 sm:gap-6">
+            <div>
             <p className="text-sm font-bold uppercase tracking-[0.24em] text-[#990000]">
               Venue
             </p>
@@ -191,6 +205,8 @@ export default function QECMLPage() {
             >
               Get directions <span aria-hidden="true">↗</span>
             </a>
+            </div>
+            </div>
           </div>
 
           <div className="h-[11.2rem] min-h-0 border-t border-neutral-200 md:h-auto md:border-l md:border-t-0">
