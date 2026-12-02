@@ -86,7 +86,7 @@ export default function QECMLSchedulePage() {
           <div>
             <h1 className="text-5xl font-bold tracking-tight text-neutral-900 sm:text-7xl">Schedule</h1>
             <div className="my-6 h-1 w-20 bg-[#FFCC00]" />
-            <p className="mt-3 text-neutral-700">March 10–12, 2027</p>
+            <p className="mt-3 text-neutral-700">March 10 – 12, 2027</p>
           </div>
           {updatedAt && (
             <p className="text-xs text-neutral-600" aria-live="polite">
