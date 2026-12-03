@@ -7,12 +7,12 @@ const IMAGE_EXTENSIONS = new Set([".png", ".jpg", ".jpeg", ".webp", ".svg", ".gi
 
 type Sponsor = { name: string; src: string };
 
-// Every image dropped into public/images/qecml/sponsors is shown in the banner.
+// Images in sponsors/upper are shown on the top row, sponsors/lower on the bottom row.
 // The filename (minus extension) is used as the sponsor name, e.g. oratomic.jpg -> "Oratomic".
-function getSponsors(): Sponsor[] {
+function getSponsors(tier: "upper" | "lower"): Sponsor[] {
   let files: string[] = [];
   try {
-    files = readdirSync(SPONSORS_DIR);
+    files = readdirSync(path.join(SPONSORS_DIR, tier));
   } catch {
     return [];
   }
@@ -26,7 +26,7 @@ function getSponsors(): Sponsor[] {
         .split(/[-_\s]+/)
         .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
         .join(" ");
-      return { name, src: `/images/qecml/sponsors/${encodeURIComponent(file)}` };
+      return { name, src: `/images/qecml/sponsors/${tier}/${encodeURIComponent(file)}` };
     });
 }
 
@@ -35,7 +35,7 @@ function getSponsors(): Sponsor[] {
 async function trimmedSrc(sponsor: Sponsor): Promise<string> {
   try {
     const { default: sharp } = await import("sharp");
-    const file = path.join(SPONSORS_DIR, decodeURIComponent(path.basename(sponsor.src)));
+    const file = path.join(SPONSORS_DIR, ...sponsor.src.replace("/images/qecml/sponsors/", "").split("/").map(decodeURIComponent));
     const buf = await sharp(await readFile(file)).trim({ threshold: 20 }).png().toBuffer();
     return `data:image/png;base64,${buf.toString("base64")}`;
   } catch {
@@ -44,11 +44,13 @@ async function trimmedSrc(sponsor: Sponsor): Promise<string> {
 }
 
 export default async function SponsorBanner() {
-  const sponsors = await Promise.all(
-    getSponsors().map(async (s) => ({ ...s, display: await trimmedSrc(s) })),
-  );
+  const withDisplay = (list: Sponsor[]) =>
+    Promise.all(list.map(async (s) => ({ ...s, display: await trimmedSrc(s) })));
+  const rows = (
+    await Promise.all([withDisplay(getSponsors("upper")), withDisplay(getSponsors("lower"))])
+  ).filter((row) => row.length > 0);
 
-  if (sponsors.length === 0) {
+  if (rows.length === 0) {
     return (
       <p className="mt-8 text-sm font-semibold uppercase tracking-[0.12em] text-neutral-600">
         Sponsors to be announced
@@ -57,17 +59,21 @@ export default async function SponsorBanner() {
   }
 
   return (
-    <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-8 rounded-lg border border-neutral-200 bg-white px-6 py-8 sm:px-10">
-      {sponsors.map((sponsor) => (
-        <li key={sponsor.src} className="flex h-16 w-40 items-center justify-center sm:h-20 sm:w-52">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={sponsor.display}
-            alt={`${sponsor.name} logo`}
-            className="max-h-full max-w-full object-contain"
-          />
-        </li>
+    <div className="mt-8 flex flex-col gap-y-8 rounded-lg border border-neutral-200 bg-white px-6 py-8 sm:px-10">
+      {rows.map((row, i) => (
+        <ul key={i} className="flex flex-wrap items-center justify-center gap-x-12 gap-y-8">
+          {row.map((sponsor) => (
+            <li key={sponsor.src} className="flex h-16 w-40 items-center justify-center sm:h-20 sm:w-52">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={sponsor.display}
+                alt={`${sponsor.name} logo`}
+                className="max-h-full max-w-full object-contain"
+              />
+            </li>
+          ))}
+        </ul>
       ))}
-    </ul>
+    </div>
   );
 }
