@@ -11,16 +11,6 @@ type UpcomingEvent = { datePrimary: string; dateSecondary: string; title: string
 
 const eventsData: UpcomingEvent[] = [
 	{
-	datePrimary: 'November',
-	dateSecondary: '18th',
-	title: 'Speaker Event',
-	location: 'E-IV Faraday Room',
-	time: '2PM',
-	description: 'Dr. Amartya Banerjee will present a talk on Machine-Learning Based Electronic Structure Prediction: From Chiral Nanostructures to Complex Alloys.',
-	link: 'https://forms.gle/wTfTTstueyKEJsRd8',
-	},
-
-	{
     datePrimary: 'March',
     dateSecondary: '10th - 12th',
     title: 'QECML 2027',
