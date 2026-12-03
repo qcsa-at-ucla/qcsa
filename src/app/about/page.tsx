@@ -32,37 +32,37 @@ const boardMembers = [
   {
     id: 1,
     name: "Victor Yu",
-    role: "President",
+    role: "Co-President",
     major: "Electrical Engineering",
-    year: "2nd Year",
-    bio: "Victor is a second year at UCLA studying Electrical Engineering with a minor in Mathematics. He works in the Petta Group to model the effects of cosmic rays on semiconductor spin qubits and to perform automated tune-up of quantum dot systems. He enjoys teaching others about quantum science, such as through QCSA's involvement in ACM Quantum. In his free time, he enjoys playing the piano, reading fantasy & science fiction, eating good food, and calisthenics. ",
+    year: "3rd Year",
+    bio: "Victor is a third year at UCLA studying Electrical Engineering with a minor in Mathematics. He works in the Petta Group to model the effects of cosmic rays on semiconductor spin qubits and to perform automated tune-up of quantum dot systems. He enjoys teaching others about quantum science, such as through QCSA's involvement in ACM Quantum. In his free time, he enjoys playing the piano, reading fantasy & science fiction, eating good food, and calisthenics. ",
     image: "/images/Victor Yu.png",
     linkedIn: "https://www.linkedin.com/in/victoryu0/"
   },
   {
+    id: 18,
+    name: "Nachiket Joshi",
+    role: "Co-President",
+    major: "Physics and Materials Engineering",
+    year: "3rd Year",
+    bio: "Nachiket is a third-year undergraduate student majoring in Physics and Materials Engineering. He currently works as a researcher in Device Research Laboratory under Prof. Kang L. Wang, where he contributes to research in condensed matter physics working towards developing topological qubits for scalable quantum computing. After graduation he hopes to pursue a PhD in Applied Physics and work in industry researching quantum hardware and devices. Apart from science, he is interested in weightlifting, rock-climbing, music, and poker.",
+    image: "/images/Nachiket.jpg",
+    linkedIn: "https://www.linkedin.com/in/nachjs/"
+  },
+  {
     id: 2,
     name: "Alexander Jürgens",
-    role: "President",
+    role: "Advisor",
     major: "EECS",
     year: "PhD Student",
     bio: "Alex is an EECS PhD student at the Narang Lab. He completed his BSc in Physics and MSc in Quantum Engineering at ETH Zürich in Switzerland and worked at IBM and the German Aerospace Center before joining UCLA in 2024. In his research, Alexander focuses on Quantum Algorithms and Learning Theory as well as optimization techniques and Machine Learning. On the rare occasion that he quantum tunnels outside the office he enjoys water sports, Brazilian Jiu Jitsu and all things Italian in nature.",
     image: "/images/alexander Jurgens.png",
     linkedIn: "https://www.linkedin.com/in/alexander-jurgens/"
   },
-   {
-    id: 3,
-    name: "Ilaana Khan",
-    role: "President",
-    major: "Physics",
-    year: "2nd Year",
-    bio: "Ilaana is an undergraduate at UCLA studying Biophysics and on the QCSA leadership board. She is involved in the research of computational fluid dynamics to model blood vessels, talent development via mixed-methods psychology, and modeling distant stars in the Milky Way galaxy. Ilaana has previously worked with the American Cancer Society, ACM, City of Austin Law Department, Society of Robotic Surgeons, and Ascension Seton Medical Center in Austin. At UCLA, Ilaana is an editor at the Society and Genetics Research Journal and co-manager of the Upsilon Lab CFD group. She is also a nationally registered Emergency Medical Technician. Outside of her academic involvements, Ilaana loves Roblox, Minecraft, and caffeine. ",
-    image: "/images/Ilaana.jpg",
-    linkedIn: "https://www.linkedin.com/in/ilaanak/"
-  },
   {
     id: 4,
     name: "Nicolas Dirnegger",
-    role: "Quantum Devices",
+    role: "Workshops Director",
     major: "Electrical Engineering",
     year: "PhD Student",
     bio: "Nicolas received a Bachelor of Science in Electrical Engineering at ETH Zurich, Switzerland in 2022 and a Master of Science in Physics at the University of California, Los Angeles in 2023. He is currently pursuing a PhD in Electrical Engineering in the NarangLab. Currently, his main research focus is on quantum sensing and quantum networks. He also has research interests in quantum error correction and quantum computation. Feel free to reach out if you want to go surfing!",
@@ -72,7 +72,7 @@ const boardMembers = [
   {
     id: 5,
     name: "Cody Fan",
-    role: "Quantum Devices",
+    role: "Workshops Director",
     major: "EE & Physics",
     year: "PhD Student",
     bio: "Cody received a double Bachelor of Science in Electrical Engineering and Physics from UCLA and a Masters of Science in Electrical Engineering from UCLA with a Distinguished Masters Thesis Award. He is currently pursuing a PhD at the Mesoscopic Optics and Quantum Electronics Lab as an NSF Graduate Research Fellow. Currently, his main research focus is on superconducting bosonic qubits and silicon color centers. Before starting graduate school, he interned at Stanford Research Institute as a Quantum Machine Learning Intern. In his free time, he enjoys producing music, cooking, fashion, and raving.",
@@ -92,30 +92,20 @@ const boardMembers = [
   {
     id: 7,
     name: "Sanskriti Shindadkar",
-    role: "Research Lead",
+    role: "Research Director",
     major: "Bioengineering",
-    year: "4th Year",
-    bio: "Sanskriti is a fourth year undergraduate bioengineering student at UCLA. She enjoys exploring quantum computing for chemistry and biological applications. She has previously led the industry collaboration with QCSA, BruinAI, and Fetch.ai to explore the use of hybrid quantum-CNNs for predicting protein-ligand binding energies. She loves hearing about projects other people are working on and are excited about, so contact her any time to chat over lunch :)",
+    year: "Masters Student",
+    bio: "Sanskriti is an undergraduate bioengineering graduate from UCLA. She enjoys exploring quantum computing for chemistry and biological applications. She has previously led the industry collaboration with QCSA, BruinAI, and Fetch.ai to explore the use of hybrid quantum-CNNs for predicting protein-ligand binding energies. She loves hearing about projects other people are working on and are excited about, so contact her any time to chat over lunch :)",
     image: "/images/sanskriti.png",
     linkedIn: "https://www.linkedin.com/in/sanskriti/"
   },
   {
-    id: 18,
-    name: "Nachiket Joshi",
-    role: "Research",
-    major: "Physics and Materials Engineering",
-    year: "2nd Year",
-    bio: "Nachiket is a second-year undergraduate student majoring in Physics and Materials Engineering. He currently works as a researcher in Device Research Laboratory under Prof. Kang L. Wang, where he contributes to research in condensed matter physics working towards developing topological qubits for scalable quantum computing. After graduation he hopes to pursue a PhD in Applied Physics and work in industry researching quantum hardware and devices. Apart from science, he is interested in weightlifting, rock-climbing, music, and poker.",
-    image: "/images/Nachiket.jpg",
-    linkedIn: "https://www.linkedin.com/in/nachjs/"
-  },
-  {
     id: 10,
     name: "Connor Engel",
-    role: "Events & Advertisement",
+    role: "VP Events",
     major: "Physics",
-    year: "3rd Year",
-    bio: "Connor is a third-year undergraduate student majoring in Physics. He currently works as a research assistant in Professor Qianhui Shi’s laboratory, where he contributes to condensed matter physics. Connor is passionate about exploring the fundamental principles of physics and is particularly fascinated by the potential of photonics in advancing quantum computing technologies. He also has an adorable dog who is terrified of Connor getting weird ideas about boxes and superpositions.",
+    year: "4th Year",
+    bio: "Connor is a fourth-year undergraduate student majoring in Physics. He currently works as a research assistant in Professor Qianhui Shi’s laboratory, where he contributes to condensed matter physics. Connor is passionate about exploring the fundamental principles of physics and is particularly fascinated by the potential of photonics in advancing quantum computing technologies. He also has an adorable dog who is terrified of Connor getting weird ideas about boxes and superpositions.",
     image: "/images/Connor.png",
     linkedIn: "https://www.linkedin.com/in/connor-engel-492216254/"
   },
@@ -123,7 +113,7 @@ const boardMembers = [
   {
     id: 12,
     name: "Clyde Villacrusis",
-    role: "Web Developer Tech Lead",
+    role: "Tech Director",
     major: "Computer Science",
     year: "1st Year Masters",
     bio: "Helloo!! Clyde Villacrusis is a graduate 1st year of Computer Science at Georgia Tech. He graduated with a dual degrees in Computer Science and Linguistics at UCLA. He is apart of the QCSA's tech team and its nonprofit and working on making an interactive and accessible website for all. He is extremely excited to learn more about Quantum Computing while also developing his tech skills. Besides QCSA. he also interned under UCLA Health to make their AI-powered application and he is also in fetch.ai x qcsa x bruin.ai research group to research more about predicting binding affinities using hybrid CNNs, traditional Machine learning modes, and quantum circuits! He also likes to play Valorant, Minecraft, nature, and caffeine. Hit him up anytime to learn or just to chat about anything!",
@@ -132,10 +122,10 @@ const boardMembers = [
   },
   { id: 13,
     name: "Dibyesh Ganguly",
-    role: "Web Developer Tech Lead",
+    role: "VP Tech",
     major: "Computer Science and Engineering",
-    year: "2nd Year",
-    bio: "Dibyesh is a sophomore at UCLA, majoring in Computer Science and Engineering and Pure Mathematics, where he primarily conducts research in High-energy QCD analyses at the Kang Research Group, with additional interests in quantum simulation and physics-driven machine learning for large-scale scientific modelling. Outside of the lab, he competes on UCLA’s Archery team, is active in IEEE at UCLA, and is a big coaster and aviation enthusiast!",
+    year: "3rd Year",
+    bio: "Dibyesh is a junior at UCLA, majoring in Computer Science and Engineering and Pure Mathematics, where he primarily conducts research in High-energy QCD analyses at the Kang Research Group, with additional interests in quantum simulation and physics-driven machine learning for large-scale scientific modelling. Outside of the lab, he competes on UCLA’s Archery team, is active in IEEE at UCLA, and is a big coaster and aviation enthusiast!",
     image: "/images/dibyesh.jpg",
     linkedIn: "https://www.linkedin.com/in/dibyeshganguly/",
   },
@@ -150,25 +140,16 @@ const boardMembers = [
   //   linkedIn: "https://www.linkedin.com/in/emma-zhang-511838245/"
   // },
   {
-    id: 20,
-    name: "Dhruv Saran",
-    role: "Web Developer",
-    major: "Computer Science",
-    year: "3rd Year",
-    bio: "Dhruv is a junior Computer Science student at UCLA with interests in software engineering, machine learning, and systems, and is actively involved in physics research, tutoring through Upsilon Pi Epsilon @ UCLA, and building impactful full-stack and AI projects.",
-    image: "/images/dhruv.png",
-    linkedIn: "https://www.linkedin.com/in/dhruv-saran/"
-  },
-  {
     id: 22,
     name: "Ivan Fang",
-    role: "Web Developer",
+    role: "Digital Infrastructure Officer",
     major: "Computer Science",
-    year: "1st Year",
+    year: "2nd Year",
     bio: "Ivan is a Computer Science student at UCLA, originally from Singapore. As part of QCSA's tech team, he works on building and maintaining the club's various websites. Outside of QCSA, he's also a developer on UCLA's ACM Dev Team and on UCLA MentorSEAS, where he supports incoming engineering students. On the quantum side, he's more of a \"curious observer\" than researcher. When he's not writing code, he's probably eating in the dining halls.",
     image: "/images/ivan.jpg",
     linkedIn: "https://www.linkedin.com/in/ivan-fang-dev/"
   },
+  /*
   {
     id: 14,
     name: "Kimberley Wu",
@@ -179,6 +160,8 @@ const boardMembers = [
     image: "/images/kimberley.png",
     linkedIn: "https://www.linkedin.com/in/kimberleywu/"
   },
+  */
+ /*
   {
     id: 15,
     name: "Gina Namkung",
@@ -189,6 +172,7 @@ const boardMembers = [
     image: "/images/gina.png",
     linkedIn: "https://www.linkedin.com/in/gina-namkung/"
   },
+  */
   /*
   {
     id: 16,
@@ -204,13 +188,44 @@ const boardMembers = [
   {
     id: 17,
     name: "Matt Guibord",
-    role: "Events & Advertisement",
+    role: "Events Officer",
     major: "Electrical Engineering",
     year: "PhD",
     bio: "Matt is an Electrical Engineering PhD student at UCLA researching quantum-limited cavity optomechanics in the Mesoscopic Optics and Quantum Electronics Laboratory. Before joining UCLA, he received his B.S. in Electrical and Computer Engineering from UIUC, where he explored the intersection of NV centers and plasmonics. Matt has previously studied distributed computing at Northrop Grumman and superconducting qubit packaging at Applied Materials. Outside of the lab, he loves to cycle, produce music, and jam on his sax",
     image: "/images/matt.JPG",
     linkedIn: "https://www.linkedin.com/in/matthew-guibord/"
   },
+  {
+    id: 18,
+    name: "Alden Santoso",
+    role: "Events & Research",
+    major: "Physics",
+    year: "3rd Year",
+    bio: "Alden is a third-year undergraduate student majoring in Physics with a minor in Mathematics. He is passionate about quantum computing and plasma physics, working under Dr. Deidra Hodges at Florida International University investigating Al/AlOx/Al Josephson Junctions. He also conducts research with the Plasma Diagnostics Group, utilizing Machine Learning techniques to improve fusion conditions. When not doing physics, he enjoys going to the gym, managing fantasy football and basketball teams, cooking, and writing food reviews on Beli.",
+    image: "/images/alden.jpg",
+    linkedIn: "https://www.linkedin.com/in/alden-santoso/"
+  },
+  {
+    id: 19,
+    name: "Rahil Mamujee",
+    role: "VP Finance",
+    major: "Business Economics",
+    year: "2nd Year",
+    bio: "Rahil is a second-year Business Economics major at UCLA and serves as QCSA’s VP of Finance, where he manages the club’s budget and funding. He is a Business Analyst Intern at the Beverly Hills Chamber of Commerce and wants to build a career in financial services. Outside of work and school, you’ll find him cooking, surfing, or DJing.",
+    image: "/images/rahil.jpg",
+    linkedIn: "https://www.linkedin.com/in/rmamujee"
+  },
+  {
+    id: 21,
+    name: "Amjed Aldarweesh",
+    role: "Quantum Devices",
+    major: "Electrical Engineering",
+    year: "1st Year",
+    bio: "Amjed is a first-year undergraduate student majoring in Electrical Engineering at UCLA. He is the Absolute Winner and Gold Medalist of the 2026 International Nuclear Science Olympiad (INSO), with a strong background in experimental physics, nuclear science, and engineering. His interests lie in quantum computing, particularly quantum hardware, device physics, and the development of scalable quantum technologies. After graduation, he hopes to pursue a PhD in Applied Physics or Electrical Engineering and contribute to cutting-edge research in quantum hardware and devices. Outside of academics, he enjoys exploring new technologies, programming, and working on hands-on engineering projects.",
+    image: "/images/amjed.jpg",
+    linkedIn: "https://www.linkedin.com/in/amjed-aldarweesh-50b2a0282?originalSubdomain=sa"
+  },
+
   // {
   //   id: 20,
   //   name: "Charles Victorio",
