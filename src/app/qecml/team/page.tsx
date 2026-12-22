@@ -13,12 +13,14 @@ export const metadata: Metadata = {
 const committees = [
   {
     title: "Scientific Committee",
-    description: "The researchers advising the QECML 2027 scientific program.",
+    description: "",
+    // description: "The researchers advising the QECML 2027 scientific program.",
     members: scientificCommittee,
   },
   {
     title: "Organizing Committee",
-    description: "The people organizing QECML 2027.",
+    description: "",
+    // description: "The people organizing QECML 2027.",
     members: organizingCommittee,
   },
 ];
